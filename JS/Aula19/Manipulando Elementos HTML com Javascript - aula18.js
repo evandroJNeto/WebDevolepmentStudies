@@ -15,7 +15,7 @@ function criarElementoInnerHtml() {
 
   console.log("Adicionando elemento ao clicar");
 
-  //   novaLi.innerHTML = '<input type="text" />';
+  //   novaLi.innerHTML = '<input type="text" />'; existe também o tipo NUMBER
   novaLi.innerHTML = "<p>Criei um parágrafo novo </p>";
   ul.appendChild(novaLi);
 }

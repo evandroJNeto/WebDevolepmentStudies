@@ -1,0 +1,22 @@
+<!--Arquivo index.html-->
+<!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="style.css" />
+        <title>Document</title>
+    </head>
+    <body>
+        <h2>Eventos em elementos HTML</h2>
+        <p 
+        onmouseover="this.style.color='red'";
+        onmouseout="this.style.color = 'black'";
+        >Passe o mouse aqui para mudar a cor do texto.</p>
+        <button onclick="alert('Botao clicado')">Clique aqui</button>
+        <input onfocus="this.placeholder = 'Campo em foco';" placeholder="Digite aqui" />
+        <img onmouseover="this.setAttribute('src','imagem2.png')";
+        onmouseout = "this.setAttribute('src','imagem1.png')" src="imagem1.png" alt="Imagem misteriosa" />
+        <script src = "script.js"></script>
+    </body>
+</html>

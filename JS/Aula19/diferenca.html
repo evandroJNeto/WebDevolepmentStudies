@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>InnerText e TextContent</title>
+    <style>
+      .oculto {
+        visibility: hidden;
+      }
+    </style>
+  </head>
+  <body>
+    <h1 style="font-size: large">Diferença de InnerText e TextContent</h1>
+
+    <button onclick="show()">Diferenças</button>
+
+    <div id="elemento-oculto" class="oculto">
+      Este é um exemplo de diferença entre innerText e textContent
+    </div>
+    <script>
+        function show(){
+            const div = document.getElementById("elemento-oculto");
+
+            console.log("TextContent: ",div.textContent);
+            console.log("InnerText: ",div.innerText);
+        }
+    </script>
+  </body>
+</html>
