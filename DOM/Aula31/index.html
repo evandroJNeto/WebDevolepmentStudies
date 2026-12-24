@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atributo vs Listener</title>
+</head>
+<body>
+    <h1>Diferenças atributos x EventListener</h1>
+    <button id = "meuBotao"> Clique Aqui</button>
+    <script>
+        const botao = document.getElementById("meuBotao");
+        botao.addEventListener("click",function(evento){
+            console.log("Manipulador de Evento 1 Adicionado com addEventListener");
+        });
+        
+        botao.addEventListener("click", function(evento){
+            console.log("Manipulador de Evento 2 Adicionado com addEventListener");
+        });
+        botao.onclick = function(evento){
+            console.log("Manipulador de evento 1 adicionado com onclick");
+        };
+        /*botao.onclick = function(evento){
+            console.log("Manipulador de evento 2 adicionado com onclick");
+        };
+        On click sobrescreve pelo ultimo*/
+    </script>
+</body>
+</html>

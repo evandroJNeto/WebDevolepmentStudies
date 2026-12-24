@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventos com Javascript</title>
+</head>
+<body>
+    <h1>Eventos com Javascript</h1>
+
+    <button id = "meuBotao"> Clique Aqui</button>
+
+    <script>
+        function clicouBotao(){
+            console.log("Clicou no botão");
+        }
+//EventListener da mais flexibilidade do que o onClick
+        let botao = document.getElementById("meuBotao");
+        botao.addEventListener("click", clicouBotao);
+
+        //Remover o manipulador após 5 segundos
+        setTimeout(function(){
+            botao.removeEventListener("click",clicouBotao);
+            console.log("Manipulador removido após 5 segundos");},5000);
+        
+    </script>
+</body>
+</html>
