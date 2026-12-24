@@ -24,8 +24,17 @@ function tornarQuadrado(){
 function verificarClasse(){
     console.log(meuElemento.className);
 }
-
+/* muito util e não precisa de if/else 
+    como eu pensei que poderia precisar*/
 function alternarFormato(){
     meuElemento.classList.toggle("circle");
     meuElemento.classList.toggle("square");
+}
+
+function verificarClasse(){
+    if(meuElemento.classList.contains("circle")){
+        console.log("O elemento possui a classe circulo")
+    }else{
+        console.log("O elemento possui a classe square");
+    }
 }
