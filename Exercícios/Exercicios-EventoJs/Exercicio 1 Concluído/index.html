@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 1</title>
+    <style>
+        #changeColor{
+            background-color: #ccc;
+            width : 200px;
+            height : 100px;
+        }
+    </style>
+</head>
+<body>
+    <div id = "changeColor">
+
+    </div>
+    <script>
+        const blockColor = document.getElementById("changeColor");
+        
+        blockColor.addEventListener("mouseover", handleMouseOver);
+        blockColor.addEventListener("mouseout", handleMouseOut);
+
+        function handleMouseOver(event){
+            event.currentTarget.style.backgroundColor = "blue";
+            console.log("Mouse passou por cima do elemento");
+        }
+
+        function handleMouseOut(event){
+            event.currentTarget.style.backgroundColor = "#ccc";
+            console.log("Mouse saiu de cima do elemento");
+        }
+
+    </script>
+</body>
+</html>

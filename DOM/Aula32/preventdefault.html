@@ -10,5 +10,16 @@
     <a href="https:://www.google.com">
         Clique aqui para ir para o google
     </a>
+    <script>
+        const link = document.getElementById("meuLink");
+
+        meuLink.addEventListener("click",function(event){
+            event.preventDefault();
+
+            console.log("O comportamento padrão do link foi previnido");
+//onde a janela nova se abre
+            window.location.href = "https:://www.youtube.com";
+        });
+    </script>
 </body>
 </html>
